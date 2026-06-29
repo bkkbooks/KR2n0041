@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR2n0041/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR2n0041/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 嵩陽石刻集記
+  date: '2015-08-24 22:55:19.349463'
+  source:
+    repository: kanripo
+    path: KR2n0041
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR2n0041_000-WYG.yaml, hash: 'sha256:b3ef25d719f2ecaf4f840b0e96895688d08654729d87e0387dab252d8329aa48'}
+  - {seq: 1, filename: KR2n0041_001-WYG.yaml, hash: 'sha256:92e5acfab248ab69ce974c67d5bad8e9db9de948d89e26317e516c1c0ff4db0f'}
+  - {seq: 2, filename: KR2n0041_002-WYG.yaml, hash: 'sha256:0d4d5f82a1bb4bd32a2ba45b794ea4fa1b3df637db897b4e2b48cb3ad6c1eed4'}
+  - {seq: 3, filename: KR2n0041_003-WYG.yaml, hash: 'sha256:d5303d2db1f8f8158cbb248b1fde19d2e2a1338e4d4da25fbcd0101368efd7e7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR2n0041_000-WYG.markers.yaml, hash: 'sha256:5a38d070fd51a039d734729f51ca4da38f83ca4a85eb393501cf2ff0734313a1'}
+  - {seq: 1, role: markers, filename: assets/KR2n0041_001-WYG.markers.yaml, hash: 'sha256:46451b7c9d7bf07048616e24b74c69581b3e84688651c23a72795f92a0add175'}
+  - {seq: 2, role: markers, filename: assets/KR2n0041_002-WYG.markers.yaml, hash: 'sha256:3881a4567c01775212d31e472fe28b6db8a12a3c347e37df1ef8c6c2610526d1'}
+  - {seq: 3, role: markers, filename: assets/KR2n0041_003-WYG.markers.yaml, hash: 'sha256:747142ba9c91c9873fe99f5a76c7f9ec2fef68683ccc04ea297b6a36fbf04f03'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR2n0041_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 518
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR2n0041_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 16335
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2n0041_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 21628
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2n0041_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 1547
+  label: 紀遺
+  type: section
+  level: 1
+hash: sha256:b660b445976775afb3b52ca9e834f305a750fa87bcfe4a0308f6a70f41cfcfa2
